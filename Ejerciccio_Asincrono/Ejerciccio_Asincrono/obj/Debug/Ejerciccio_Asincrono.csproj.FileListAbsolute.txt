@@ -1,0 +1,8 @@
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\bin\Debug\Ejerciccio_Asincrono.exe.config
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\bin\Debug\Ejerciccio_Asincrono.exe
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\bin\Debug\Ejerciccio_Asincrono.pdb
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\obj\Debug\Ejerciccio_Asincrono.csproj.AssemblyReference.cache
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\obj\Debug\Ejerciccio_Asincrono.csproj.SuggestedBindingRedirects.cache
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\obj\Debug\Ejerciccio_Asincrono.csproj.CoreCompileInputs.cache
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\obj\Debug\Ejerciccio_Asincrono.exe
+C:\Users\2000z\Desktop\Univer\Teoria de lenguajes\Ejerciccio_Asincrono\Ejerciccio_Asincrono\obj\Debug\Ejerciccio_Asincrono.pdb
